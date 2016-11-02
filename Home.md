@@ -18,6 +18,6 @@ In case you named wrong your migration file and did not apply it :
 This includes destroying and rebuilding all the tables, and seed them.
 * php artisan migrate:refresh --seed
 
-In case of obscur troubles like class UsersTableSeeder doesn't exists, try :
+In case of obscurs troubles like class UsersTableSeeder doesn't exists, try :
 * composer dump-autoload
 
