@@ -12,3 +12,12 @@ To create a migration, refer to the steps described here : https://www.laravel.c
 In case you named wrong your migration file and did not apply it :
 * Delete de migration file wrong named
 * composer dump-autoload 
+
+## Recreate the database
+
+This includes destroying and rebuilding all the tables, and seed them.
+* php artisan migrate:refresh --seed
+
+In case of obscur troubles like class UsersTableSeeder doesn't exists, try :
+* composer dump-autoload
+
