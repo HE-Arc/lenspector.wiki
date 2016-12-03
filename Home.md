@@ -21,3 +21,19 @@ This includes destroying and rebuilding all the tables, and seed them.
 In case of obscurs troubles like class UsersTableSeeder doesn't exists, try :
 * composer dump-autoload
 
+## Error Class 'Barryvdh\Debugbar\ServiceProvider' not found
+
+This error may happens when you try to launch php artisan server.
+
+To solve it, do : 
+`composer update`
+
+You may have some troubles like : 
+`laravel/framework v5.3.0 requires ext-mbstring * -> the requested PHP extension mbstring is missing from your system.`
+In that you should uncomment the following line in your php.ini : 
+
+`extension=php_mbstring.dll`
+
+Then launch `composer dump-autoload` and it should works.
+
+
