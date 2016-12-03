@@ -30,6 +30,7 @@ To solve it, do :
 
 You may have some troubles like : 
 `laravel/framework v5.3.0 requires ext-mbstring * -> the requested PHP extension mbstring is missing from your system.`
+
 In that you should uncomment the following line in your php.ini : 
 
 `extension=php_mbstring.dll`
