@@ -36,4 +36,8 @@ In that you should uncomment the following line in your php.ini :
 
 Then launch `composer dump-autoload` and it should works.
 
+# GroupBy with ORM doesn't work
+
+As seen [here](http://stackoverflow.com/questions/39344897/group-by-not-working-after-upgrading-to-laravel-5-3), with Laravel 5.3, you must set the flag `strict=false` in the `./config/database.php` file.
+
 
