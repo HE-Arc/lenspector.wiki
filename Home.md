@@ -40,4 +40,17 @@ Then launch `composer dump-autoload` and it should works.
 
 As seen [here](http://stackoverflow.com/questions/39344897/group-by-not-working-after-upgrading-to-laravel-5-3), with Laravel 5.3, you must set the flag `strict=false` in the `./config/database.php` file.
 
+## Prensentation
 
+If you just want to see the slideshow, install [`pandoc`](http://pandoc.org/) if it is not already installed on your system and add it to your `PATH`. This software is needed to generate the slideshow in `HTML` or whatever file format. Then just go to the `doc/slides` directory and launch `make html`. It will generate a HTML slideshow file which can be opened with you browser.
+
+### Windows users
+
+As Windows system doesn't have a make command. You need to install [`MinGW`](http://www.mingw.org/) and then add its `bin` directory to you `PATH`. You can then use `mingw32-make` instead of `make` to generate the slideshow.
+
+### Launch the slideshow on stage
+
+If you need a tool allowing you to visualize notes and next slide (stage situation):
+* Just clone [this repository](https://github.com/paulrouget/dzslides).
+* Open the `onstage.html` file in the `shells` directory using your favourite web browser.
+* Follow the instructions and voilà!
