@@ -40,7 +40,7 @@ Then launch `composer dump-autoload` and it should works.
 
 As seen [here](http://stackoverflow.com/questions/39344897/group-by-not-working-after-upgrading-to-laravel-5-3), with Laravel 5.3, you must set the flag `strict=false` in the `./config/database.php` file.
 
-## Prensentation
+## Presentation
 
 If you just want to see the slideshow, install [`pandoc`](http://pandoc.org/) if it is not already installed on your system and add it to your `PATH`. This software is needed to generate the slideshow in `HTML` or whatever file format. Then just go to the `doc/slides` directory and launch `make html`. It will generate a HTML slideshow file which can be opened with you browser.
 
