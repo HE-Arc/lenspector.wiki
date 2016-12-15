@@ -54,3 +54,7 @@ If you need a tool allowing you to visualize notes and next slide (stage situati
 * Just clone [this repository](https://github.com/paulrouget/dzslides).
 * Open the `onstage.html` file in the `shells` directory using your favourite web browser.
 * Follow the instructions and voilà!
+
+### References for some other features
+
+* [Autocompletion example with Typeahead and Bloodhound](http://jsfiddle.net/Fresh/1hrk0qso/)
